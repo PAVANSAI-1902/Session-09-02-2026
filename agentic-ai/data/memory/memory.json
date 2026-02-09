@@ -1,0 +1,26 @@
+[
+  {
+    "user": "write file notes.txt Agentic AI is powerful",
+    "agent": "Written successfully."
+  },
+  {
+    "user": "Write file note.txt You are good",
+    "agent": "Written successfully. \n\n(Note.txt contains:\n\"You are good\")"
+  },
+  {
+    "user": "Write file note.txt You are good",
+    "agent": "Written successfully.\n\n(The contents of note.txt has been updated to:\n\n\"You are good\")"
+  },
+  {
+    "user": "Write file note.txt You are good",
+    "agent": "Written successfully.\n\n(Note.txt contains:\n\"You are good\")"
+  },
+  {
+    "user": "Write file notes.txt You are good",
+    "agent": "Written successfully.\n\n(Note.txt contains:\n\"You are good\")"
+  },
+  {
+    "user": "write file make.txt hello pavan",
+    "agent": "Created and wrote to make.txt"
+  }
+]
